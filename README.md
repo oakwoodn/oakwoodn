@@ -1,25 +1,22 @@
 <div align="center">
   
-  ![](https://komarev.com/ghpvc/?username=oakwoodn&color=FCFCFC&style=plastic&label=🐺")
+  ![](https://komarev.com/ghpvc/?username=oakwoodn&color=2f2c88&style=plastic&label=🦄")
 
 </p>
-<img width="300" height="250" alt="9121ce8f32f8293d67bee500aa74caae" src="https://github.com/user-attachments/assets/8dfea0ff-543d-42f6-a469-42f35eb57325" />
+<img width="350" height="250" alt="9121ce8f32f8293d67bee500aa74caae" src="https://files.catbox.moe/et7bzs.jpg" />
 
 
 
 
+$${\color{#2f2c88}loé \space or \space maxㅤ.ㅤinfp}$$
 
+$${\color{#2f2c88}If \space looks \space could \space kill \space - \space A \space Heartwell \space ending}$$
 
-
-$${\color{#A3A3A3}loé \space or \space maxㅤ.ㅤinfp}$$
-
-$${\color{#C7CACB}If \space looks \space could \space kill \space - \space A \space Heartwell \space ending}$$
-
-$${\color{DBDDE}⌢}$$
+$${\color{2f2c88}⌢}$$
 </p>
-<img width="16" height="8" alt="image" src="https://github.com/user-attachments/assets/519d0c42-3e0f-4bb9-9e41-0ef1a3c11ea9" />
+<img width="16" height="8" alt="image" src="https://files.catbox.moe/nxv8jq.gif" />
 
 </p>
-<img width="26" height="21" alt="17855034702511578233005150231711" src="https://github.com/user-attachments/assets/94898f23-c87a-401a-a5ee-8cbbb95a56f8" />
+<img width="26" height="21" alt="17855034702511578233005150231711" src="https://files.catbox.moe/nxv8jq.gif" />
 
 
